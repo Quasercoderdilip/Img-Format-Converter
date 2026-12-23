@@ -1,4 +1,4 @@
-Img Format Converter Done by Dilip Kumar & Prakavi
+Img Format Converter Done by Prakavi & Dilip Kumar
 
 <img width="1919" height="825" alt="image" src="https://github.com/user-attachments/assets/18f06f76-6eae-4c46-af56-7024fbfba38c" />
 
